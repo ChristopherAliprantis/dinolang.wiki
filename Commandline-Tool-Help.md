@@ -10,12 +10,6 @@ gives link to the wiki
 
 example: & "C:path\to\dino" -h
 
-**--mode or -m**
-
-pick mode like release or debug
-
-example: & "C:path\to\dino" -m Release
-
 **-c or --code**
 
 a string of Dino code to run if you don't have a file
