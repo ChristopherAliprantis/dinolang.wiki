@@ -1,1 +1,1 @@
-Welcome to the dinolang wiki!
+Welcome to the Dino wiki!
