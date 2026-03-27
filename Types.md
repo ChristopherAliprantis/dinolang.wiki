@@ -11,3 +11,7 @@ example of declaration: a = 8;
 a string like :hello: or :Hello, World!:
 
 example of declaration: a = :🧇:;
+
+**Tips**
+
+A variable can have two words as a name but be careful because then variable 6num would be mixed with var 6 num.
