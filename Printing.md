@@ -8,6 +8,8 @@ example: print(a);
 
 example: print(7.2);
 
-**Printing Strigs**
+**Printing Strings**
 
 example: print(:Hello, World!:);
+
+NOTE: \n or other newline ways do not work but print(); does
