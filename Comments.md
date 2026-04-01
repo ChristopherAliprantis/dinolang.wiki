@@ -10,3 +10,5 @@ must be per line you can't have "print(:invalid code:) //dasdd;"
 
 //print(var)
 print(2);
+
+NOTE: the multi-line comment is code because multi-line comments are commonly use to comment out blocks of code
