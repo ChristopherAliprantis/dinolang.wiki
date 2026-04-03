@@ -1,5 +1,6 @@
 NOTE: all lines must end with ;
 
+NOTE: for some reason this wiki isn't in order so read printing and types page before reading this one
 **Print**
 
 print(func());
@@ -16,6 +17,7 @@ var = func();
 
 return(:Hello, World:);
 
+returns can be empty
 **End**
 
 #endfunc;
@@ -28,4 +30,23 @@ return(:Hello, World:);
 
 print(str5());
 
-**PARAMETERS NOT ADDED YET**
+output:
+
+5
+
+**Example With Parameters**
+
+#func prwnl(in);
+    print(in);
+    print();
+    return();
+#endfunc();
+
+prwnl(:this has a newline:);
+
+output:
+
+this has a newline
+
+
+    
