@@ -1,4 +1,4 @@
-NOTE: all lines must end with ;
+```NOTE: all lines must end with ;
 
 NOTE: for some reason this wiki isn't in order so read printing and types page before reading this one
 **Print**
@@ -49,4 +49,4 @@ output:
 this has a newline
 
 
-    
+```
