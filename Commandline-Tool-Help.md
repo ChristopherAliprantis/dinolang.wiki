@@ -8,7 +8,7 @@ example: & "C:path\to\dino" --help
 
 gives link to the wiki
 
-example: & "C:path\to\dino" -h
+example: & "C:path\to\dino" -h true
 
 **-c or --code**
 
