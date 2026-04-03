@@ -13,5 +13,3 @@ example: print(7.2);
 example: print(:Hello, World!:);
 
 NOTE: \n or other newline ways do not work but print(); does do a newline
-
-WARNING: do not directly print :);: for that will break the interpreter
