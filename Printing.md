@@ -1,4 +1,3 @@
-NOTE: all lines have to end with semicolons.
 
 **Printing variables**
 
