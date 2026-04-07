@@ -2,13 +2,13 @@ NOTE: all lines of code have to end with semicolon.
 
 **num**
 
-a number like 7.89 or 5(turned to C# decimal type)
+a number like 7.89 or 5(turned to a C# 'decimal')
 
 example of declaration: a = 8;
 
 **string**
 
-a string like :hello: or :Hello, World!:(turned to C# string type)
+a string like :hello: or :Hello, World!:(turned to a C# 'string')
 
 example of declaration: a = :🧇:;
 
