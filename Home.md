@@ -1,1 +1,1 @@
-Welcome to the Dino wiki!
+NOTE: for some reason this wiki isn't in order so read other pages you think you should read before before you read one
