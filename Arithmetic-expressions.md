@@ -1,5 +1,5 @@
 
-**+(2 or more)**
+**+(2 nums or strings or more)**
 
 example: print(+(7, 8))
 output: 15
