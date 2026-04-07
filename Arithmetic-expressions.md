@@ -1,4 +1,3 @@
-NOTE: all lines must end with ;
 
 **+(2 or more)**
 
