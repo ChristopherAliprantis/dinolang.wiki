@@ -1,1 +1,2 @@
 NOTE: for some reason this wiki isn't in order so read other pages you think you should read before before you read one
+NOTE: all lines of code have to end with semicolon(you can not put a semicolon if you wanna comment out the code but for comments read on the comments wiki page)
