@@ -1,4 +1,3 @@
-NOTE: all lines of code have to end with semicolon.
 
 **num**
 
