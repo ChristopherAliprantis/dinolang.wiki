@@ -1,4 +1,3 @@
-NOTE: every line has to end with semicolon
 
 **Comments**
 
