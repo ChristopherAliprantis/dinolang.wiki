@@ -1,4 +1,9 @@
 
+**Print Functions**
+
+"print(string);", a method that prints text to terminal, then adds a newline to text 
+"printnnl(string);", "print(string;)" but it doesn't add a newline to the text
+
 **Printing variables**
 
 example: print(a);
