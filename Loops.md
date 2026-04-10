@@ -8,9 +8,9 @@
 
 **NOTES**
 
-a loop cannot go in a loop you can fix this by making a function and putting the loop in it then calling the function from the loop
-loops can go in functions
-you manually have to increment and make a variable to track the index of the loop
+a loop cannot go in a loop you can fix this by making a function and putting the loop in it then calling the function from the loop<br>
+loops can go in functions<br>
+you manually have to increment and make a variable to track the index of the loop<br>
 
 **Example**
 
