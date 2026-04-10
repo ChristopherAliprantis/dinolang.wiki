@@ -1,6 +1,6 @@
 **Declaration**
 
-#loop ((variable that the 0-indexed loop count is), (times it loops(the value in this just has to return a num type)))
+#loop ((variable that the 0-indexed loop count is))
 
 **Ending**
 
@@ -10,6 +10,7 @@
 
 a loop cannot go in a loop you can fix this by making a function and putting the loop in it then calling the function from the loop
 loops can go in functions
+you manually have to increment and make a variable to track the index of the loop
 
 **Example**
 
@@ -21,7 +22,7 @@ count = 10;<br>
 now = 0;<br>
 last = 1;<br>
 temp = 0;<br>
-#loop (count, i);<br>
+#loop (count);<br>
     printnnl(now);<br>
     print(:,:);<br>
     temp = now;<br>
