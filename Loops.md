@@ -17,27 +17,27 @@ NOTE: add a tab or 4 spaces in the code of the loop, the example doesn't have th
 
 CODE(this is a fibonacci program using loops):
 
-count = 10;
-now = 0;
-last = 1;
-temp = 0;
-#loop (count, i);
-    printnnl(now);
-    print(:,:);
-    temp = now;
-    now = +(now, last);
-    last = temp;
-#endloop;
+count = 10;<br>
+now = 0;<br>
+last = 1;<br>
+temp = 0;<br>
+#loop (count, i);<br>
+    printnnl(now);<br>
+    print(:,:);<br>
+    temp = now;<br>
+    now = +(now, last);<br>
+    last = temp;<br>
+#endloop;<br>
 
 OUTPUT:
 
-0,
-1.0,
-1.0,
-2.0,
-3.0,
-5.0,
-8.0,
-13.0,
-21.0,
-34.0,
+0,<br>
+1.0,<br>
+1.0,<br>
+2.0,<br>
+3.0,<br>
+5.0,<br>
+8.0,<br>
+13.0,<br>
+21.0,<br>
+34.0,<br>
