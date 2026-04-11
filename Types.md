@@ -5,8 +5,6 @@ a number like 7.89 or 5(turned to a C# 'decimal')
 
 example of declaration: a = 8;
 
-example of converting to string Ntostring(examplenum);
-
 **string**
 
 a string like :hello: or :Hello, World!:(turned to a C# 'string')
