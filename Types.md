@@ -11,6 +11,14 @@ a string like :hello: or :Hello, World!:(turned to a C# 'string')
 
 example of declaration: a = :🧇:;
 
+**bool**
+
+a boolean like true or false(turned to C# 'bool')
+
+example of declaration: a = true;
+
+example of being reversed a = !(true);
+
 **Tips**
 
 A variable can have two words as a name but be careful because then variable 6num would be mixed with variable 6 num by the interpreter.
