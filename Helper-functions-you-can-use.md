@@ -19,13 +19,13 @@ code:<br>
     return();<br>
 #endfunc;<br>
 in: spaces(8);
-out(
-
-
-
-
-
-
-
-
-)
+out(<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+)<br>
