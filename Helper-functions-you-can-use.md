@@ -18,7 +18,7 @@ code:<br>
     #endloop;<br>
     return();<br>
 #endfunc;<br>
-in: spaces(8);
+in: spaces(8);<br>
 out(<br>
 <br>
 <br>
