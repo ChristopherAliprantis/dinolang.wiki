@@ -8,3 +8,24 @@ code:<br>
 #endfunc;<br>
 in: print(!=(7, 77.576576));
 out: True
+
+**spaces(num)**
+
+code:<br>
+#func spaces(am);<br>
+    #loop(am);<br>
+	print();<br>
+    #endloop;<br>
+    return();<br>
+#endfunc;<br>
+in: spaces(8);
+out(
+
+
+
+
+
+
+
+
+)
