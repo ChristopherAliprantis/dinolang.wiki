@@ -6,7 +6,7 @@ code:<br>
     var = ==(a, b);<br>
     return(!(var));<br>
 #endfunc;<br>
-in: print(!=(7, 77.576576));
+in: print(!=(7, 77.576576));<br>
 out: True
 
 **spaces(num)**
