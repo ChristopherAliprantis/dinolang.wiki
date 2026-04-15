@@ -1,0 +1,10 @@
+NOTE: the github markdown renderer won't include the first 4 spaces in a function but do do that for code cleanliness
+**!=(type, type)**
+
+code:<br>
+#func !=(a, b);<br>
+    var = ==(a, b);<br>
+    return(!(var));<br>
+#endfunc;<br>
+in: print(!=(7, 77.576576));
+out: True
