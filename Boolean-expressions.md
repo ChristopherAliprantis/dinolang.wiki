@@ -1,4 +1,4 @@
-NOTE: all boolean expressions return a bool
+NOTE: all boolean expressions return a bool 
 
 **==(type, type)**
 
