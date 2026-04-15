@@ -19,6 +19,10 @@ example of declaration: a = true;
 
 example of being reversed a = !(true);
 
+**null**
+
+example of declaration: a = null;
+
 **Tips**
 
 A variable can have two words as a name but be careful because then variable 6num would be mixed with variable 6 num by the interpreter.
