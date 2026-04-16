@@ -14,3 +14,13 @@ output: False
 
 example: print(<(3, 8));
 output: True
+
+**or(bool, bool)**
+
+example: print(or(true, false));
+output: True
+
+**and(bool, bool)**
+
+example: print(and(false, false));
+output: False
