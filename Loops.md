@@ -1,6 +1,6 @@
 **Declaration**
 
-#loop ((variable that the 0-indexed loop count is))
+#loop ((amount of times you want it to go(this is 0-indexed))); or #loop ((boolean value(goes until the value is false)));
 
 **Ending**
 
