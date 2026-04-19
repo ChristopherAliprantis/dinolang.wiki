@@ -5,6 +5,11 @@ NOTE: all boolean expressions return a bool
 example: print(==(2, 2));<br>
 output: True
 
+**!=(type, type)**
+
+example: print(!=(2, 2));<br>
+output: False
+
 **>(num, num)**
 
 example: print(>(3, 8));<br>
