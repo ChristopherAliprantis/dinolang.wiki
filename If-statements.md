@@ -7,7 +7,7 @@ ending example:
 #endif;
 
 can go in functions, outside functions, in loops, and outside functions, but not in ifs<br>
-can make a function return stuff in a function<br>
+can make a function return stuff if in a function<br>
 
 **Example**
 
