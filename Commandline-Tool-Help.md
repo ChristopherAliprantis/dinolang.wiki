@@ -20,4 +20,5 @@ example: & "C:path\to\dino" -c "print(:Hello, World!:)"
 
 the file to run
 
-example: & "C:path\to\dino" -f "C:path\to\file.dno"
+example: & "C:path\to\dino" -f "file.dno"
+example: & "C:path\to\dino" -f "math.dno, file.dno"
