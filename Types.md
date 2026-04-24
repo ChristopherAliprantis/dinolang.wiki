@@ -11,6 +11,11 @@ a string like :hello: or :Hello, World!:(turned to a C# 'string')
 
 example of declaration: a = :🧇:;
 
+function to get a character from: charat(string, 0-indexed index);<br>
+example of that function in work:<br>
+in: charat(hello, 3);<br>
+out: l<br>
+
 **bool**
 
 a boolean like true or false(turned to C# 'bool')
