@@ -12,9 +12,14 @@ a string like :hello: or :Hello, World!:(turned to a C# 'string')
 example of declaration: a = :🧇:;
 
 function to get a character from: charat(string, 0-indexed index);<br>
-example of that function in work:<br>
+example:<br>
 in: charat(hello, 3);<br>
 out: l<br>
+
+function to get string length: Slen(string);<br>
+example:<br>
+in: Slen(:hello:);<br>
+out: 5<br>
 
 **bool**
 
