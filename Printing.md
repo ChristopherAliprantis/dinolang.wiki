@@ -16,4 +16,5 @@ example: print(7.2);
 
 example: print(:Hello, World!:);
 
-NOTE: \n or other newline ways do not work but print(); does do a newline
+NOTE: \n or other newline ways do not work but print(); does do a newline<br>
+NOTE: when printing they turn values to strings, check the Types section to see how types are when turned to string
