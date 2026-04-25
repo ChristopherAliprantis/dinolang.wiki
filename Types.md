@@ -23,6 +23,11 @@ example:<br>
 in: Slen(:hello:);<br>
 out: 5<br>
 
+function to turn it to num: ToNum(string);<br>
+example:<br>
+in: ToNum(:257436.88:);<br>
+out: 257436.88<br>
+
 **bool**
 
 a boolean like true or false(turned to C# 'bool')
@@ -44,3 +49,13 @@ example if turned to string: NULL
 A variable can have two words as a name but be careful because then variable 6num would be mixed with variable 6 num by the interpreter.
 
 use COLON symbol for ":" character because the Dino string would be ::: then and the interpreter wouldn't be able to parse it
+
+SHARED FUNCTIONS:
+
+**ToString(type)**
+
+example: ToString(null);<br>
+out: NULL<br>
+
+
+
