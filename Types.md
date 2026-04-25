@@ -5,6 +5,8 @@ a number like 7.89 or 5(turned to a C# 'decimal')
 
 example of declaration: a = 8;
 
+example if turned to string: 8.98
+
 **string**
 
 a string like :hello: or :Hello, World!:(turned to a C# 'string')
@@ -29,9 +31,13 @@ example of declaration: a = true;
 
 example of being reversed a = !(true);
 
+example if turned to string: TRUE
+
 **null**
 
 example of declaration: a = null;
+
+example if turned to string: NULL
 
 **Tips**
 
