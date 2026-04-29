@@ -1,6 +1,6 @@
 **Declaration**
 
-#loop ((amount of times you want it to go(this is 0-indexed))); or #loop ((boolean value(goes until the value is false)));
+#loop ((amount of times you want it to go(this is 0-indexed and stored as a long))); or #loop ((boolean value(goes until the value is false)));
 
 **Ending**
 
