@@ -22,3 +22,5 @@ the file to run
 
 example: & "C:path\to\dino" -f "file.dno"
 example: & "C:path\to\dino" -f "math.dno, file.dno"
+
+TIP: you can make a file called files.txt, put your files in there separated by a comma(with no space after) and you can do -f "$(Get-Content files.txt -Raw)"
