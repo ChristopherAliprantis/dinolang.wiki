@@ -14,6 +14,12 @@ loops can go in ifs<br>
 loops can go outside of functions<br>
 you manually have to increment and make a variable to track the index of the loop<br>
 
+**Loop-Specific commands**
+
+continue;, goes to the next iteration
+
+break;, stops the loop
+
 **Example**
 
 NOTE: add a tab or 4 spaces in the code of the loop, the example doesn't have this because of github's markdown renderer
