@@ -7,11 +7,25 @@ example of declaration: a = 8;
 
 example if turned to string: 8.98
 
+function to get the absolute of a num: abs(num);<br>
+example:<br>
+in: abs(-88898.98);<br>
+out: 88898.98<br>
+
 **string**
 
 a string like :hello: or :Hello, World!:(turned to a C# 'string')
 
 example of declaration: a = :🧇:;
+
+symbol to represent newline: NL<br>
+example:<br>
+in: print(+(:I am:, NL, :the best.:));<br>
+out(
+I am
+
+the best.
+)
 
 function to get a character from: charat(string, 0-indexed index);<br>
 example:<br>
@@ -22,11 +36,6 @@ function to get string length: Slen(string);<br>
 example:<br>
 in: Slen(:hello:);<br>
 out: 5<br>
-
-function to turn it to num: ToNum(string);<br>
-example:<br>
-in: ToNum(:257436.88:);<br>
-out: 257436.88<br>
 
 function to find if it starts with something: StartsWith((string), (string));<br>
 example;<br>
@@ -61,12 +70,21 @@ A variable can have two words as a name but be careful because then variable 6nu
 
 use COLON symbol for ":" character because the Dino string would be ::: then and the interpreter wouldn't be able to parse it
 
+use COMMA symbol for commas if you put a comma as an input and Dino thinks you put more parameters then required
+
+use BLANK symbol for empty strings, it's more readable than str = ::; 
+
 SHARED FUNCTIONS:
 
 **ToString(type)**
 
 example: ToString(null);<br>
 out: NULL<br>
+
+**ToNum(type)**
+
+example: ToNum(false);<br>
+out: 0<br>
 
 
 
