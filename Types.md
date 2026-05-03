@@ -20,7 +20,7 @@ example of declaration: a = :🧇:;
 
 symbol to represent newline: NL<br>
 example:<br>
-in: print(+(:I am:, NL, :the best.:));<br>
+in: print(+(:I am:, NL, NL, :the best.:));<br>
 out(
 I am
 
