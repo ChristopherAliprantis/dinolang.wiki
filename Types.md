@@ -12,6 +12,21 @@ example:<br>
 in: abs(-88898.98);<br>
 out: 88898.98<br>
 
+function to see if the number is negative: isneg(num);<br>
+example:<br>
+in: isneg(negnum);<br>
+out: true<br>
+
+function to see if the number is neutral: isneut(num);<br>
+example:<br>
+in: isneut(7);<br>
+out: false<br>
+
+function to see if number is positive: ispos(num);<br>
+example:<br>
+in: ispos(negnum)<br>
+out: false<br>
+
 **string**
 
 a string like :hello: or :Hello, World!:(turned to a C# 'string')
