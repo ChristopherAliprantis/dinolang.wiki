@@ -1,5 +1,5 @@
 
-**Print Functions**
+**Print Functions:**
 
 "print(string);", a method that prints text to terminal, then adds a newline to text 
 "printnnl(string);", "print(string;)" but it doesn't add a newline to the text
@@ -18,3 +18,11 @@ example: print(:Hello, World!:);
 
 NOTE: \n or other newline ways do not work but print(); does do a newline<br>
 NOTE: when printing they turn values to strings, check the Types section to see how types are when turned to string
+
+**External calls:**
+
+**PowershellCall(string);**
+
+example: PowershellCall(:echo h:);
+
+NOTE: it calls Windows Powershell, not the new cross platform one
