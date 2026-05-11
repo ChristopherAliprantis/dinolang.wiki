@@ -1,9 +1,9 @@
 
 **Comments**
 
-start with // and with ; or nothing because then the interpreter wont include the line if it is nothing
+start with // and with ;
 
-must be per line you can't have "print(:invalid code:) //dasdd;"
+must be per line you can't have "print(:invalid code:) //dasdd;", but you can have "print(:invalid code:); //dasdd;"
 
 **Multi-Line Comment Example**
 
