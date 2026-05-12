@@ -83,6 +83,8 @@ example if turned to string: NULL
 
 **Tips**
 
+SYMBOLS:
+
 A variable can have two words as a name but be careful because then variable 6num would be mixed with variable 6 num by the interpreter.
 
 use COLON symbol for ":" character because the Dino string would be ::: then and the interpreter wouldn't be able to parse it
