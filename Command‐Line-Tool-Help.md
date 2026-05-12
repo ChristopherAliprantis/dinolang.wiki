@@ -1,6 +1,6 @@
 **--help**
 
-gives a menu of commandline flags.
+gives a menu of command-line flags.
 
 example: & "C:path\to\dino" --help
 
