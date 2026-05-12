@@ -25,4 +25,4 @@ NOTE: when printing they turn values to strings, check the Types section to see 
 
 example: PowershellCall(:echo h:);
 
-NOTE: it calls Windows Powershell, not the new cross platform one
+NOTE: it calls Windows Powershell, not the new cross platform one, also the errors get printed last
