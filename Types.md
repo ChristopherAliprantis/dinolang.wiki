@@ -75,6 +75,8 @@ example if turned to string: TRUE
 
 **null**
 
+it's just null(turned to C# 'null')
+
 example of declaration: a = null;
 
 example if turned to string: NULL
