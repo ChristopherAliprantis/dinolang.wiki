@@ -22,8 +22,10 @@ returns can be empty
 
 **Example**
 
+NOTE: you should usually have 4 spaces at the beggining of a function's line for clear code, but you can't see it on here because of the markdown renderer
+
 #func str5();<br>
-return(:5:);<br>
+   return(:5:);<br>
 #endfunc;<br>
 
 print(str5());
