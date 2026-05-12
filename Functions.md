@@ -52,5 +52,3 @@ output
 this has a newline
 
 )
-
-NOTE: you should usually have 4 spaces at the beggining of a function's line for clear code, but you can't see it on here because of the markdown renderer
