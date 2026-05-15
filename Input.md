@@ -18,4 +18,4 @@ true, the key you enter is hid<br>
 
 it's ReadLine(); but it hides the input<br>
 like entering a password in a cli.<br>
-so it's called ReadLineP();, ReadLine Password.<br>
+so it's called ReadLineP();, Read Line Password.<br>
