@@ -21,4 +21,8 @@ output: 2
 example: print(*(4.5, 2));
 output: 9
 
-NOTE: You cannot embed (symbol)()s into (symbol)()s yet 
+NOTE: You cannot embed (symbol)()s into (symbol)()s yet
+
+**%(2 nums or more)**
+
+example
