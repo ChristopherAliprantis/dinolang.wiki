@@ -1,28 +1,27 @@
 
 **+(2 nums or strings or more)**
 
-example: print(+(7, 8));
-output: 15
-example: print(+(:2:, :8:, :!:));
-output: 28!
+example: print(+(7, 8));<br>
+output: 15<br>
+example: print(+(:2:, :8:, :!:));<br>
+output: 28!<br>
 
 **-(2 nums or more)**
 
-example: print(-(8, 9, 8.678));
-output: -9.678
+example: print(-(8, 9, 8.678));<br>
+output: -9.678<br>
 
 **/(2 nums or more)**
 
-example: print(/(4, 2));
-output: 2
+example: print(/(4, 2));<br>
+output: 2<br>
 
 ***(2 nums or more)**
 
-example: print(*(4.5, 2));
-output: 9
-
-NOTE: You cannot embed (symbol)()s into (symbol)()s yet
+example: print(*(4.5, 2));<br>
+output: 9<br>
 
 **%(2 nums or more)**
 
-example
+example: print(%(2, 3));<br>
+output: 2<br>
