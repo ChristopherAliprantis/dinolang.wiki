@@ -93,6 +93,8 @@ use COMMA symbol for commas if you put a comma as an input and Dino thinks you p
 
 use BLANK symbol for empty strings, it's more readable than str = ::; 
 
+use SC symbol for ";"
+
 SHARED FUNCTIONS:
 
 **ToString(type)**
