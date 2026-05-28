@@ -28,7 +28,7 @@ takes those parameters converts them to microseconds and adds them up
 the parameters of GetT(num, num, num); and GetD(num, num, num); combined<br>
 and it takes those parameters converts them to microseconds and adds them up<br>
 
-**addminute(num);**
+**AddMinutes(num);**
 
 multiplies the parameter by the amount of microseconds in a minute<br>
 and returns that value
