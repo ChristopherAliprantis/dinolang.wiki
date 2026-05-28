@@ -28,6 +28,11 @@ takes those parameters converts them to microseconds and adds them up
 the parameters of GetT(num, num, num); and GetD(num, num, num); combined<br>
 and it takes those parameters converts them to microseconds and adds them up<br>
 
+**addminute(num);**
+
+multiplies the parameter by the amount of microseconds in a minute<br>
+and returns that value
+
 NOTES:
 
 Time functions are just an amount of microseconds that return a num(which is a 128 bit, base 10, floating point number)
