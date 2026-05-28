@@ -7,9 +7,9 @@
 * [Comments](Comments)
 * [Types](Types)
 * [Output](Output)
+* [Input](Input)
 * [Arithmetic Expressions](Arithmetic-expressions)
 * [Boolean Expressions](Boolean-expressions)
-* [Input](Input)
 
 ### Code Blocks
 * [If Statements](If-statements)
