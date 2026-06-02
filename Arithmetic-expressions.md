@@ -23,5 +23,14 @@ output: 9<br>
 
 **%(2 nums or more)**
 
+is the modulo operator
+
 example: print(%(2, 3));<br>
 output: 2<br>
+
+**FD(2 nums or more)**
+
+is the floor division operator
+
+example: print(FD(11.5, 6));<br>
+output: 1<br>
