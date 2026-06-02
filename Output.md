@@ -33,7 +33,7 @@ NOTE: it calls Windows Powershell, not the new cross platform one, also the erro
 
 exits program with the parameter as exit code
 
-**Derr(string)**
+**Derr(string, bool)**
 
-prints your parameter<br>
+prints: "(parameter1), (LINE)"(it prints no newline added to end if the second parameter equals true)<br>
 and does Exit(1);<br>
