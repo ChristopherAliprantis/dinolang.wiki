@@ -17,7 +17,7 @@
 * [Functions](Functions)
 
 ### Advanced
-* [Program Stuff](Program Stuff)
+* [Program Stuff](Program-Stuff)
 * [Randoms](Randoms)
 * [Threading](Threading)
 * [Time](Time)
