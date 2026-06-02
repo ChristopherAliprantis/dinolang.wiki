@@ -5,7 +5,7 @@
 
 ### Firsts
 * [Comments](Comments)
-* [Types and Symbols](types-and-symbols)
+* [Types and Symbols](Types-and-Symbols)
 * [Output](Output)
 * [Input](Input)
 * [Arithmetic Expressions](Arithmetic-expressions)
@@ -17,6 +17,7 @@
 * [Functions](Functions)
 
 ### Advanced
+* [Program Stuff](Program Stuff)
 * [Randoms](Randoms)
 * [Threading](Threading)
 * [Time](Time)
