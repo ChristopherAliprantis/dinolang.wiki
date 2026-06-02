@@ -1,1 +1,12 @@
- d
+**Exit(num)**
+
+exits program with the parameter as exit code
+
+**Line(num)**
+
+returns the the string of current index of lines executed - parameter 1 
+
+**Derr(string, bool)**
+
+prints: "(parameter1), (line before line where the function was called)"(it prints no newline added to end if the second parameter equals true)<br>
+and does Exit(1);<br>
