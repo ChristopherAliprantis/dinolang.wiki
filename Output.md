@@ -26,14 +26,3 @@ NOTE: when printing they turn values to strings, check the Types section to see 
 example: PowershellCall(:echo h:);
 
 NOTE: it calls Windows Powershell, not the new cross platform one, also the errors get printed last
-
-**Program things:**
-
-**Exit(num)**
-
-exits program with the parameter as exit code
-
-**Derr(string, bool)**
-
-prints: "(parameter1), (line before line where the function was called)"(it prints no newline added to end if the second parameter equals true)<br>
-and does Exit(1);<br>
