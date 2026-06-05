@@ -1,4 +1,4 @@
-## Dino Programming Language Documentation Index
+## Dino Programming Language Documentation Table of Contents
 
 ### Before You Start
 * [Command Line Tool Help](Command‐Line-Tool-Help)
