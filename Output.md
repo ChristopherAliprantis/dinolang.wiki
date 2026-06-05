@@ -27,7 +27,7 @@ example: PowershellCall(:echo h:);
 
 NOTE: it calls Windows Powershell, not the new cross platform one, also the errors get printed last
 
-**File operations:**
+<!-- **File operations:**
 
 **WriteToFile(string, string);**
 
@@ -48,4 +48,4 @@ it's the same as CreateFile(string, string); but it creates a folder instead of 
 **DeleteItem(string);**
 
 deletes the file or folder at the path in the parameter<br>
-it will delete recursively if it's a folder
+it will delete recursively if it's a folder -->
