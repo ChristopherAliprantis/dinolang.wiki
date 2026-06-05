@@ -22,7 +22,7 @@ it's ReadLine(); but it hides the input<br>
 like entering a password in a cli.<br>
 so it's called ReadLineP();, Read Line Password.<br>
 
-**File Input:**
+<!-- **File Input:**
 
 **GetContent(string);**
 
@@ -35,6 +35,6 @@ if the path's item is a file, it will return the contents of the file as a strin
 
 **GetAppDataPath();**
 
-returns the path to the user's AppData folder(the one before Roaming, LocalLow, and Local).
+returns the path to the user's AppData folder(the one before Roaming, LocalLow, and Local). -->
 
 
