@@ -26,3 +26,26 @@ NOTE: when printing they turn values to strings, check the Types section to see 
 example: PowershellCall(:echo h:);
 
 NOTE: it calls Windows Powershell, not the new cross platform one, also the errors get printed last
+
+**File operations:**
+
+**WriteToFile(string, string);**
+
+overrides the contents of the file with parameter 1 as the path<br>
+and parameter 2 as the content
+
+to add content to the file, just have a string of the old content + your new content and write that to the file
+
+**CreateFile(string, string);**
+
+creates a file with paramter 1 as path<br>
+and parameter 2 as name<br>
+
+**CreateFolder(string, string);**
+
+it's the same as CreateFile(string, string); but it creates a folder instead of a file
+
+**DeleteItem(string);**
+
+deletes the file or folder at the path in the parameter<br>
+it will delete recursively if it's a folder
