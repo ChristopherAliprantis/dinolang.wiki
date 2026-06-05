@@ -53,15 +53,19 @@ in: Slen(:hello:);<br>
 out: 5<br>
 
 function to find if it starts with something: StartsWith((string), (string));<br>
-example;<br>
-in : StartsWith(:6778:, :6:);<br>
+example:<br>
+in: StartsWith(:6778:, :6:);<br>
 out: true<br>
 
 function to find if it ends with something: EndsWith((string), (string));<br>
-example;<br>
-in : EndsWith(:6778:, :6:);<br>
+example:<br>
+in: EndsWith(:6778:, :6:);<br>
 out: false<br>
 
+function to if the string contains a string: ContainsStr((string), (string));<br>
+example:<br>
+in: ContainsStr(bigstring, :12egyq3:);<br>
+out: true<br>
 
 **bool**
 
