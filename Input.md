@@ -1,3 +1,5 @@
+**Text Input:**
+
 **ReadLine();**
 
 example:<br>
@@ -19,3 +21,20 @@ true, the key you enter is hid<br>
 it's ReadLine(); but it hides the input<br>
 like entering a password in a cli.<br>
 so it's called ReadLineP();, Read Line Password.<br>
+
+**File Input:**
+
+**GetContent(string);**
+
+returns the contents of the path in the parameter,<br>
+
+if the path's item is a folder, it will return a formatted string of the contents of the folder as paths<br>
+the formatted string is just each item is separated by NL
+
+if the path's item is a file, it will return the contents of the file as a string(with NLs)
+
+**GetAppDataPath();**
+
+returns the path to the user's AppData folder(the one before Roaming, LocalLow, and Local).
+
+
