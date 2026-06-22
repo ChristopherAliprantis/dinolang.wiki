@@ -4,7 +4,7 @@ exits program with the parameter as exit code
 
 **Line(num)**
 
-returns the the string of the line that was executed before the statement index's - parameter 1 
+returns the the string of the statement's line's index - parameter 1 
 
 **Derr(string, bool)**
 
