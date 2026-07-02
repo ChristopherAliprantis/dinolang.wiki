@@ -6,8 +6,8 @@ ending example:
 
 #endif;
 
-can go in functions, outside functions, in loops, and outside functions, but not in ifs<br>
-can make a function return stuff if in a function<br>
+ifs can go in functions, outside functions, in loops, and outside functions, but not in ifs<br>
+can call function or loop-specific commands<br>
 
 **Example**
 
