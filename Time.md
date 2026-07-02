@@ -28,10 +28,15 @@ takes those parameters converts them to microseconds and adds them up
 the parameters of GetT(num, num, num); and GetD(num, num, num); combined<br>
 and it takes those parameters converts them to microseconds and adds them up<br>
 
-**AddMinutes(num);**
+**AddMinutes(value, num);**
 
-multiplies the parameter by the amount of microseconds in a minute<br>
-and returns that value
+multiplies parameter 2 by the amount of microseconds in a minute<br>
+and returns that value of that + parameter 1<br>
+
+**TimeToString();**
+
+example: TimeToString(68688000000000);<br>
+out: 795d 00h 00m 00s 000ms 000µs<br>
 
 NOTES:
 
