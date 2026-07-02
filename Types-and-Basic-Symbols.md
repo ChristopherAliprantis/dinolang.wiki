@@ -62,6 +62,10 @@ example:<br>
 in: EndsWith(:6778:, :6:);<br>
 out: false<br>
 
+function to get the part of the string from start index to end index(0-based): SubString(string,num, num);
+example: SubString(:33dd*:, 0, 3);<br>
+out: :33dd:
+
 function to find if the string contains a string: ContainsStr((string), (string));<br>
 example:<br>
 in: ContainsStr(bigstring, :12egyq3:);<br>
