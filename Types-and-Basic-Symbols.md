@@ -62,10 +62,18 @@ example:<br>
 in: EndsWith(:6778:, :6:);<br>
 out: false<br>
 
-function to if the string contains a string: ContainsStr((string), (string));<br>
+function to find if the string contains a string: ContainsStr((string), (string));<br>
 example:<br>
 in: ContainsStr(bigstring, :12egyq3:);<br>
 out: true<br>
+
+function to turn all letters lowercase: LowerStr(string);<br>
+example: Lowerstr(:HELLOoo:);<br>
+out: :hellooo:<br>
+
+function to turn all letters capital: UpperStr(string);<br>
+example: UpperStr(:happy!:);<br>
+out: :HAPPY!:<br>
 
 **bool**
 
