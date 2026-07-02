@@ -13,6 +13,7 @@ loops can go in functions<br>
 loops can go in ifs<br>
 loops can go outside of functions<br>
 you manually have to increment and make a variable to track the index of the loop<br>
+loops can call function or if-specific commands<br>
 
 **Loop-Specific commands(you can now use them in ifs as long if the if is in a loop)**
 
