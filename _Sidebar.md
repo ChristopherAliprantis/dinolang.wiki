@@ -1,4 +1,4 @@
-## Dino Programming Language Documentation Table of Contents
+<!-- ## Dino Programming Language Documentation Table of Contents
 
 ### Before You Start
 * [Command Line Tool Help](Command‐Line-Tool-Help)
@@ -15,7 +15,8 @@
 ### Code Blocks
 * [If Statements](If-statements)
 * [Loops](Loops)
-* [Functions](Functions)
+* [Functions](Functions) -->
+###wiki temporarily empty until Dino 1.4 is released
 
 ### Advanced
 * [Program Stuff](Program-Stuff)
