@@ -15,11 +15,11 @@
 ### Code Blocks
 * [If Statements](If-statements)
 * [Loops](Loops)
-* [Functions](Functions) -->
-###wiki temporarily empty until Dino 1.4 is released
+* [Functions](Functions)
 
 ### Advanced
 * [Program Stuff](Program-Stuff)
 * [Randoms](Randoms)
 * [Threading](Threading)
-* [Time](Time)
+* [Time](Time)-->
+###wiki temporarily empty until Dino 1.4 is released
