@@ -10,6 +10,7 @@
 * [Input](Input)
 * [Arithmetic Expressions](Arithmetic-expressions)
 * [Boolean Expressions](Boolean-expressions)
+* [More Complex Basic Math](More-Complex-Basic-Math)
 
 ### Code Blocks
 * [If Statements](If-statements)
