@@ -1,4 +1,4 @@
-<!-- ## Dino Programming Language Documentation Table of Contents
+## Dino Programming Language Documentation Table of Contents
 
 ### Before You Start
 * [Command Line Tool Help](Command‐Line-Tool-Help)
@@ -21,5 +21,4 @@
 * [Program Stuff](Program-Stuff)
 * [Randoms](Randoms)
 * [Threading](Threading)
-* [Time](Time)-->
-### wiki temporarily empty until Dino 1.4 is released
+* [Time](Time)
