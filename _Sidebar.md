@@ -5,7 +5,7 @@
 
 ### Firsts
 * [Comments](Comments)
-* [Types and Basic Symbols](Types-and-Basic-Symbols)
+* [Types, Basic Symbols, and Type Related](Types,-Basic-Symbols,-and-Type‐related)
 * [Output](Output)
 * [Input](Input)
 * [Arithmetic Expressions](Arithmetic-expressions)
