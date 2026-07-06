@@ -1,3 +1,4 @@
+**TYPES:**
 
 **num**
 
@@ -97,11 +98,13 @@ example of declaration: a = null;
 
 example if turned to string: NULL
 
-**Tips**
+**OTHER:**
 
-SYMBOLS:
+**tips**
 
 A variable can have two words as a name but be careful because then variable 6num would be mixed with variable 6 num by the interpreter.
+
+**symbols**
 
 use COLON symbol for ":" character because the Dino string would be ::: then and the interpreter wouldn't be able to parse it
 
@@ -111,7 +114,7 @@ use BLANK symbol for empty strings, it's more readable than str = ::;
 
 use SC symbol for ";"
 
-SHARED FUNCTIONS:
+**shared functios**
 
 **ToString(type)**
 
