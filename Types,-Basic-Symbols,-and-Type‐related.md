@@ -65,7 +65,7 @@ out: false<br>
 
 function to do exclusive end-index substring: SubString(string,num, num);
 example: SubString(:33dd*:, 0, 3);<br>
-out: :33d:<br>
+out: 33d<br>
 
 function to find if the string contains a string: ContainsStr((string), (string));<br>
 example:<br>
@@ -74,11 +74,11 @@ out: true<br>
 
 function to turn all letters lowercase: LowerStr(string);<br>
 example: Lowerstr(:HELLOoo:);<br>
-out: :hellooo:<br>
+out: hellooo<br>
 
 function to turn all letters capital: UpperStr(string);<br>
 example: UpperStr(:happy!:);<br>
-out: :HAPPY!:<br>
+out: HAPPY!<br>
 
 **bool**
 
@@ -114,7 +114,7 @@ use BLANK symbol for empty strings, it's more readable than str = ::;
 
 use SC symbol for ";"
 
-**shared functios**
+**shared functions**
 
 **ToString(type)**
 
