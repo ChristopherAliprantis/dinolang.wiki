@@ -43,6 +43,8 @@ out: 0d 05h 04m 02s 000ms 000µs<br>
 
 example: DateToString(621355968000000000);<br>
 out: 01/01/1970<br>
+
+NOTE: the date format is based on system settings
 -->
 
 NOTES:
