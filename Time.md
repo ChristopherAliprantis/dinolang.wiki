@@ -23,6 +23,8 @@ parameter 3: years(1 = 365 days)
 
 takes those parameters converts them to microseconds and adds them up
 
+NOTE: for GetD(num,num,num); since it doesn't account for leap years you need to manage that yourself <!--but DateToString(num); accounts for leap years-->
+
 **GetDT(num, num, num, num, num, num);**
 
 the parameters of GetT(num, num, num); and GetD(num, num, num); combined<br>
@@ -46,8 +48,3 @@ out: 01/01/1970<br>
 
 NOTE: the date format is based on system settings
 -->
-
-NOTES:
-
-for GetD(num,num,num); since it doesn't account for leap years you need to manage that yourself<br>
-<!--but DateToString(num); accounts for leap years-->
