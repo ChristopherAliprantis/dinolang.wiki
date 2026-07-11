@@ -35,8 +35,9 @@ and returns that value of that + parameter 1<br>
 
 **TimeToString();**
 
-example: TimeToString(68688000000000);<br>
+example: TimeToString();<br>
 out: 795d 00h 00m 00s 000ms 000µs<br>
+<!--  -->
 
 NOTES:
 
