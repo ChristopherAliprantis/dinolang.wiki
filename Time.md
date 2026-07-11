@@ -33,11 +33,14 @@ and it takes those parameters converts them to microseconds and adds them up<br>
 multiplies parameter 2 by the amount of microseconds in a minute<br>
 and returns that value of that + parameter 1<br>
 
-**TimeToString();**
+**TimeToString(num);**
 
-example: TimeToString();<br>
-out: 795d 00h 00m 00s 000ms 000µs<br>
-<!--  -->
+example: TimeToString(18242000000);<br>
+out: 0d 05h 04m 02s 000ms 000µs<br>
+<!--out: 05:04:02<br>
+
+**DateToString(num);**
+-->
 
 NOTES:
 
