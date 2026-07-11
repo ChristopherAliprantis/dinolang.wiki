@@ -40,11 +40,11 @@ out: 0d 05h 04m 02s 000ms 000µs<br>
 <!--out: 05:04:02<br>
 
 **DateToString(num);**
+
+example: DateToString(621355968000000000);<br>
+out: 01/01/1970<br>
 -->
 
 NOTES:
 
-Time functions are just an amount of microseconds that return a num(which is a 128 bit, base 10, floating point number)
-
-you can add the functions because each returns a num, so it add the microseconds
-
+for GetD(num,num,num); since it doesn't account for leap years you need to manage that yourself
