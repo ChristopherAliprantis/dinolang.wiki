@@ -49,4 +49,5 @@ NOTE: the date format is based on system settings
 
 NOTES:
 
-for GetD(num,num,num); since it doesn't account for leap years you need to manage that yourself
+for GetD(num,num,num); since it doesn't account for leap years you need to manage that yourself<br>
+<!--but DateToString(num); accounts for leap years-->
