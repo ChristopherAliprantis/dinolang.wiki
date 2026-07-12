@@ -100,9 +100,21 @@ example if turned to string: NULL
 
 **OTHER:**
 
-**tips**
+**variables**
+
+a variable is a sord you can assign to a value<br>
+like doing this:
+
+bignum = 12332234322;
+
+will assign the word bignum to the number 12332234322<br>
+so now when every you type bignum as a value, it uses 12332234322 as the value
+
+**tips/warnings**
 
 A variable can have two words as a name but be careful because then variable 6num would be mixed with variable 6 num by the interpreter.
+
+<!--Dino uses scoping so if you wanna use a variable outside of a loop, declare it outside of a loop so it doesn't get erased from memory-->
 
 **symbols**
 
