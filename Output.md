@@ -2,7 +2,9 @@
 **Print Functions:**
 
 "print(string);", a method that prints text to terminal, then adds a newline to text 
-"printnnl(string);", "print(string;)" but it doesn't add a newline to the text
+"printnnl(string);", "print(string);" but it doesn't add a newline to the text
+<!-- "printC(string, num, num, num);", "print(string);" but the new 2nd, 3rd, and 4th parameters represent an rgb combination for color
+"printnnlC(string, num, num, num);", "printC(string,num,num,num)" but it is for "printnnl(string);" -->
 
 **Printing variables**
 
