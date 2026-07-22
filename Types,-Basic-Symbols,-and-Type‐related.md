@@ -98,9 +98,9 @@ example of declaration: a = null;
 
 example if turned to string: NULL
 
-**OTHER:**
+**VARIABLES:**
 
-**variables**
+**basics**
 
 a variable is a sord you can assign to a value<br>
 like doing this:
@@ -109,6 +109,13 @@ bignum = 12332234322;
 
 will assign the word bignum to the number 12332234322<br>
 so now when every you type bignum as a value, it uses 12332234322 as the value
+
+<!--**values**
+
+a value is a variable that can only be assigned once
+-->
+
+**OTHER:**
 
 **tips/warnings**
 
