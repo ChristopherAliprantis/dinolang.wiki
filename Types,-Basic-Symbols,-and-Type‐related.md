@@ -113,6 +113,12 @@ so now when every you type bignum as a value, it uses 12332234322 as the value
 <!--**values**
 
 a value is a variable that can only be assigned once
+
+to assign one, the value has to start with (R!)
+
+example:
+
+bigconstant = (R!)23434253245377;
 -->
 
 **OTHER:**
