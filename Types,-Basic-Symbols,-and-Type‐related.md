@@ -110,7 +110,7 @@ bignum = 12332234322;
 will assign the word bignum to the number 12332234322<br>
 so now when every you type bignum as a value, it uses 12332234322 as the value
 
-<!--**values**
+**values**
 
 a value is a variable that can only be assigned once
 
@@ -119,7 +119,6 @@ to assign one, the value has to start with (R!)
 example:
 
 bigconstant = (R!)23434253245377;
--->
 
 **OTHER:**
 
@@ -127,7 +126,7 @@ bigconstant = (R!)23434253245377;
 
 A variable can have two words as a name but be careful because then variable 6num would be mixed with variable 6 num by the interpreter.
 
-<!--Dino uses scoping so if you wanna use a variable outside of a loop, declare it outside of a loop so it doesn't get erased from memory-->
+Dino uses scoping so if you wanna use a variable outside of a loop, declare it outside of a loop so it doesn't get erased from memory
 
 **symbols**
 
