@@ -3,8 +3,8 @@
 
 "print(string);", a method that prints text to terminal, then adds a newline to text 
 "printnnl(string);", "print(string);" but it doesn't add a newline to the text
-<!-- "printC(string, num, num, num);", "print(string);" but the new 2nd, 3rd, and 4th parameters represent an rgb combination for color
-"printnnlC(string, num, num, num);", "printC(string,num,num,num)" but it is for "printnnl(string);" -->
+"printC(string, num, num, num);", "print(string);" but the new 2nd, 3rd, and 4th parameters represent an rgb combination for color
+"printnnlC(string, num, num, num);", "printC(string,num,num,num)" but it is for "printnnl(string);"
 
 **Printing variables**
 
@@ -21,13 +21,13 @@ example: print(:Hello, World!:);
 NOTE: \n or other newline ways do not work but print(); does do a newline<br>
 NOTE: when printing they turn values to strings, check the Types section to see how types are when turned to string
 
-<!-- **Color related:**
+**Color related:**
 
 **setBGColor(num, num, num);**
 
 to set the background color of text if you put -1, -1, -1 as parameters it will do the terminal's default background, but else it excepts<br>
 normal rgb values 0-255
--->
+
 **External calls:**
 
 **PowershellCall(string);**
