@@ -12,6 +12,8 @@ var = func();
 
 #func func();
 
+~<-- NOTE: if you have parameters don't name them the same name as a Value -->
+
 **Return**
 
 return(:Hello, World:);
