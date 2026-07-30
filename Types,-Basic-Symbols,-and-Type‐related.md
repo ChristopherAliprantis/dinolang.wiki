@@ -98,6 +98,14 @@ example of declaration: a = null;
 
 example if turned to string: NULL
 
+<!--
+**lists**
+
+mapped to C# 'List<dynamic>'
+
+example of declaration: list = { 7, :8ate8:, 9};
+-->
+
 **VARIABLES:**
 
 **basics**
