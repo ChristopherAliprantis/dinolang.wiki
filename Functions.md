@@ -12,7 +12,7 @@ var = func();
 
 #func func();
 
-~<-- NOTE: if you have parameters don't name them the same name as a Value -->
+<!-- NOTE: if you have parameters don't name them the same name as a Value -->
 
 **Return**
 
