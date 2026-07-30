@@ -104,6 +104,23 @@ example if turned to string: NULL
 mapped to C# 'List<dynamic>'
 
 example of declaration: list = { 7, :8ate8:, 9};
+
+function to add items: addtolist(list, type);<br>
+example: addtolist(bignumbers, 3424234212423424);<br>
+
+function to get an item at index: AtLIndex(list, num);<br>
+example: AtLIndex(strings, 2);<br>
+out: :|--HELLO--|:<br>
+
+function to assign a value to an item at an index: AssignAtLIndex(list, num, type);<br>
+example: AssignAtLIndex(mylist, 1, 6);<br>
+
+function to remove an item at an index: RemoveAtLIndex(list, num);<br>
+example: RemoveAtLIndex(mylist, 3);<br>
+
+function to get length of the list: Llen(list);<br>
+example: Llen(biglist);<br>
+out: 253<br>
 -->
 
 **VARIABLES:**
