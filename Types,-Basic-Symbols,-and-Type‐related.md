@@ -80,6 +80,7 @@ function to turn all letters capital: UpperStr(string);<br>
 example: UpperStr(:happy!:);<br>
 out: HAPPY!<br>
 
+<!--
 function to split a string's elements by a string separator and turn the segments into a list(discussed later in this document): Ssplit(string, string);<br>
 example: Ssplit(:3, 4, 5:);<br>
 out: { :3:, : 4:, : 5:}<br>
@@ -91,7 +92,7 @@ out: { :4,:, :6.7,:, :8,:, :9,:}
 function that does Ssplit but keeps the separator on the left of each item Ssplitandkeeponleft(string, string);<br>
 example: Ssplitandkeeponleft(strnums);<br>
 out: { :,4:, :,6.7:, :,8:, :,9:}
-
+-->
 **bool**
 
 a boolean like true or false(turned to C# 'bool')
