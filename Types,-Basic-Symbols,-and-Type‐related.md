@@ -80,7 +80,6 @@ function to turn all letters capital: UpperStr(string);<br>
 example: UpperStr(:happy!:);<br>
 out: HAPPY!<br>
 
-<!--
 function to split a string's elements by a string separator and turn the segments into a list(discussed later in this document): Ssplit(string, string);<br>
 example: Ssplit(:3, 4, 5:);<br>
 out: { :3:, : 4:, : 5:}<br>
@@ -92,7 +91,7 @@ out: { :4,:, :6.7,:, :8,:, :9,:}
 function that does Ssplit but keeps the separator on the left of each item Ssplitandkeeponleft(string, string);<br>
 example: Ssplitandkeeponleft(strnums);<br>
 out: { :,4:, :,6.7:, :,8:, :,9:}
--->
+
 **bool**
 
 a boolean like true or false(turned to C# 'bool')
@@ -111,7 +110,6 @@ example of declaration: a = null;
 
 example if turned to string: NULL
 
-<!--
 **lists**
 
 mapped to C# 'List<dynamic>'
@@ -138,7 +136,7 @@ out: 253<br>
 function to find is the list contains a specific value: Lcontains(list, type);<br>
 example: Lcontains(biglist, 87987);<br>
 out: false<br>
--->
+
 
 **VARIABLES:**
 
@@ -197,10 +195,8 @@ out: 0<br>
 example: GetType(:test string:);<br>
 out: string<br>
 
-<!--
 **CheckType(string, type);**
 
 example: CheckType(:num:, :45:);<br>
 out: FALSE
--->
 
