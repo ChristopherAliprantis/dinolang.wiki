@@ -1,3 +1,4 @@
+<!--
 ## Dino Programming Language Documentation Table of Contents
 
 ### Before You Start
@@ -19,6 +20,8 @@
 
 ### Advanced
 * [Program Stuff](Program-Stuff)
+-->
+documentation temporarily unavailable
 * [Randoms](Randoms)
 * [Threading](Threading)
 * [Time](Time)
