@@ -88,6 +88,10 @@ out: this is a string<br>
 function to turn a string's characters into list elements: StringToList(string);<br>
 example: StringToList(:hello:);<br>
 out: { :h:, :e:, :l:, :l:, :o:}
+
+function to turn a string's characters into list elements representing its unicode number: StringToListWithNums(string);<br>
+example: StringToListWithNums(:hello:);<br>
+out: { 104, 101, 108, 108, 111}<br>
 -->
 function to split a string's elements by a string separator and turn the segments into a list(discussed later in this document): Ssplit(string, string);<br>
 example: Ssplit(:3, 4, 5:);<br>
