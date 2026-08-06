@@ -84,6 +84,10 @@ out: HAPPY!<br>
 function to replace string in a string with another string: Replace(string, string, string);<br>
 example: Replace(str, COLON, : :);<br>
 out: this is a string<br>
+
+function to turn a string's characters into list elements: StringToList(string);<br>
+example: StringToList(:hello:);<br>
+out: { :h:, :e:, :l:, :l:, :o:}
 -->
 function to split a string's elements by a string separator and turn the segments into a list(discussed later in this document): Ssplit(string, string);<br>
 example: Ssplit(:3, 4, 5:);<br>
