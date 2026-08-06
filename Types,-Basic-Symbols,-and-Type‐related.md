@@ -80,6 +80,11 @@ function to turn all letters capital: UpperStr(string);<br>
 example: UpperStr(:happy!:);<br>
 out: HAPPY!<br>
 
+<!--
+function to replace string in a string with another string: Replace(string, string, string);<br>
+example: Replace(str, COLON, : :);<br>
+out: this is a string<br>
+-->
 function to split a string's elements by a string separator and turn the segments into a list(discussed later in this document): Ssplit(string, string);<br>
 example: Ssplit(:3, 4, 5:);<br>
 out: { :3:, : 4:, : 5:}<br>
