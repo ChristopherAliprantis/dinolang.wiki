@@ -134,7 +134,7 @@ example: addtolist(bignumbers, 3424234212423424);<br>
 
 function to get an item at index: AtLIndex(list, num);<br>
 example: AtLIndex(strings, 2);<br>
-out: :|--HELLO--|:<br>
+out: |--HELLO--|<br>
 
 function to assign a value to an item at an index: AssignAtLIndex(list, num, type);<br>
 example: AssignAtLIndex(mylist, 1, 6);<br>
