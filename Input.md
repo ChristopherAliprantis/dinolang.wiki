@@ -36,6 +36,7 @@ returns the contents of the path in the parameter,<br>
 
 if the path's item is a folder, it will return a formatted string of the contents of the folder as paths<br>
 the formatted string is just each item is separated by NL
+<!-- if the path's item is a folder, it will return a list of the contents of the folder as paths -->
 
 if the path's item is a file, it will return the contents of the file as a string(with NLs)
 
