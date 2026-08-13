@@ -114,6 +114,15 @@ CANNOT BE TURNED TO A STRING
 function that initializes one(you can't write the items in a declaration): MakeDictionary();<br>
 example: var dict = MakeDictionary();<br>
 out: (an empty dictionary)
+
+function to assign a key to a value: SetDKey(dictionary, string, type);<br>
+example: SetDKey(equations, :6*7:, 42);<br>
+out: the key 6*7 in the dictionary equations now has a value of 42<br>
+
+function to read a key's value GetDKey(dictionary, string);<br>
+example: GetDKey(emojis, :thumbs_up:);<br>
+out: 👍<br>
+
 -->
 
 **bool**
