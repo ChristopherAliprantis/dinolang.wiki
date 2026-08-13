@@ -125,6 +125,8 @@ example if turned to string: NULL
 
 **lists**
 
+example if turned to string: { 1, 2, 4, 8, 16, 32}
+
 mapped to C# 'List<dynamic>'
 
 example of declaration: list = { 7, :8ate8:, 9};
