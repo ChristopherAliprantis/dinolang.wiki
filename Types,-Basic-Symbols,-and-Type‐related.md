@@ -123,6 +123,10 @@ function to read a key's value GetDKey(dictionary, string);<br>
 example: GetDKey(emojis, :thumbs_up:);<br>
 out: 👍<br>
 
+function to remove a key: RemoveDKey(dictionary, string);<br>
+example: RemoveDKey(data, :bugreport:);<br>
+out: the key gets removed<br>
+
 -->
 
 **bool**
