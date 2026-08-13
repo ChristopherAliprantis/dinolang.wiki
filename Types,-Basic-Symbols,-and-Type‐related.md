@@ -105,6 +105,17 @@ function that does Ssplit but keeps the separator on the left of each item Sspli
 example: Ssplitandkeeponleft(strnums);<br>
 out: { :,4:, :,6.7:, :,8:, :,9:}
 
+<!--**dictionary**
+
+mapped to C# 'Dictionary<string, dynamic>'
+
+CANNOT BE TURNED TO A STRING
+
+function that initializes one(you can't write the items in a declaration): MakeDictionary();<br>
+example: var dict = MakeDictionary();<br>
+out: (an empty dictionary)
+-->
+
 **bool**
 
 a boolean like true or false(turned to C# 'bool')
