@@ -107,7 +107,7 @@ out: { :,4:, :,6.7:, :,8:, :,9:}
 
 <!--**dictionary**
 
-mapped to C# 'Dictionary<string, dynamic>'
+mapped to C# ''' Dictionary<string, dynamic> '''
 
 CANNOT BE TURNED TO A STRING
 
@@ -138,7 +138,7 @@ example if turned to string: NULL
 
 example if turned to string: { 1, 2, 4, 8, 16, 32}
 
-mapped to C# 'List<dynamic>'
+mapped to C# ''' List<dynamic> '''
 
 example of declaration: list = { 7, :8ate8:, 9};
 
