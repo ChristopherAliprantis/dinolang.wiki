@@ -80,7 +80,6 @@ function to turn all letters capital: UpperStr(string);<br>
 example: UpperStr(:happy!:);<br>
 out: HAPPY!<br>
 
-<!--
 function to replace string in a string with another string: Replace(string, string, string);<br>
 example: Replace(str, COLON, : :);<br>
 out: this is a string<br>
@@ -92,7 +91,7 @@ out: { :h:, :e:, :l:, :l:, :o:}
 function to turn a string's characters into list elements representing its unicode number: StringToListWithNums(string);<br>
 example: StringToListWithNums(:hello:);<br>
 out: { 104, 101, 108, 108, 111}<br>
--->
+
 function to split a string's elements by a string separator and turn the segments into a list(discussed later in this document): Ssplit(string, string);<br>
 example: Ssplit(:3, 4, 5:);<br>
 out: { :3:, : 4:, : 5:}<br>
@@ -105,7 +104,7 @@ function that does Ssplit but keeps the separator on the left of each item Sspli
 example: Ssplitandkeeponleft(strnums);<br>
 out: { :,4:, :,6.7:, :,8:, :,9:}
 
-<!--**dictionary**
+**dictionary**
 
 mapped to C# ``` Dictionary<string, dynamic> ```
 
@@ -126,8 +125,6 @@ out: 👍<br>
 function to remove a key: RemoveDKey(dictionary, string);<br>
 example: RemoveDKey(data, :bugreport:);<br>
 out: the key gets removed<br>
-
--->
 
 **bool**
 
