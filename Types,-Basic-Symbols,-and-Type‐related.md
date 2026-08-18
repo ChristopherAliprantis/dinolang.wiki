@@ -86,7 +86,7 @@ out: this is a string<br>
 
 function to turn a string's characters into list elements: StringToList(string);<br>
 example: StringToList(:hello:);<br>
-out: { :h:, :e:, :l:, :l:, :o:}
+out: ```{ :h:, :e:, :l:, :l:, :o:}```
 
 function to turn a string's characters into list elements representing its unicode number: StringToListWithNums(string);<br>
 example: StringToListWithNums(:hello:);<br>
