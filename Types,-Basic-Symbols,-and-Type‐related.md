@@ -126,6 +126,12 @@ function to remove a key: RemoveDKey(dictionary, string);<br>
 example: RemoveDKey(data, :bugreport:);<br>
 out: the key gets removed<br>
 
+<!--
+function to get a key while removing it: PopDKey(dictionary, string);<br>
+example: PopDKey(trees, :46:);<br>
+out: {:4/4/2004:, 23}<br>
+-->
+
 **bool**
 
 a boolean like true or false(turned to C# 'bool')
