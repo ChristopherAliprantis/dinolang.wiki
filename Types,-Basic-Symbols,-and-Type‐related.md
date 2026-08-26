@@ -126,11 +126,9 @@ function to remove a key: RemoveDKey(dictionary, string);<br>
 example: RemoveDKey(data, :bugreport:);<br>
 out: the key gets removed<br>
 
-<!--
 function to get a key while removing it: PopDKey(dictionary, string);<br>
 example: PopDKey(trees, :46:);<br>
 out: {:4/4/2004:, 23}<br>
--->
 
 **bool**
 
@@ -219,6 +217,8 @@ use COMMA symbol for commas if you put a comma as an input and Dino thinks you p
 use BLANK symbol for empty strings, it's more readable than str = ::; 
 
 use SC symbol for ";"
+
+use PI symbol to get Π but the value is exactly 3.1415926535897932384626433833
 
 **shared functions**
 
