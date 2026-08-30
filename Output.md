@@ -25,7 +25,7 @@ NOTE: when printing they turn values to strings, check the Types section to see 
 
 **setBGColor(num, num, num);**
 
-to set the background color of text if you put -1, -1, -1 as parameters it will do the terminal's default background, but else it excepts<br>
+to set the background color of text if you put -1, -1, -1 as parameters it will reset to the terminal's default background, but else it excepts<br>
 normal rgb values 0-255
 
 **External calls:**
