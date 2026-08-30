@@ -12,7 +12,7 @@ can call function or loop-specific commands<br>
 **Example**
 
 ```
-#if (<(var, 9));<br>
-    print(:9 is greater than var:);<br>
+#if (<(var, 9));
+    print(:9 is greater than var:);
 #endif
     
