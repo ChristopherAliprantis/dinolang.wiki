@@ -58,3 +58,12 @@ it's the same as CreateFile(string, string); but it creates a folder instead of 
 
 deletes the file or folder at the path in the parameter<br>
 it will delete recursively if it's a folder
+
+<!--
+**JSON operations**
+
+**JSONSerialize(type);**
+
+serializes the type you give it into an output of JSON
+
+-->
