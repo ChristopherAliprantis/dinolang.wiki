@@ -25,30 +25,27 @@ returns can be empty
 
 **Example**
 
-NOTE: you should usually have 4 spaces at the beggining of a function's line for clear code, but you can't see it on here because of the markdown renderer
-
-#func str5();<br>
-   return(:5:);<br>
-#endfunc;<br>
+```
+#func str5();
+   return(:5:);
+#endfunc;
 
 print(str5());
-
+```
 output:
 
 5
 
-NOTE: you should usually have 4 spaces at the beggining of a function's line for clear code, but you can't see it on here because of the markdown renderer
-
 **Example With Parameters**
-
-#func prwnl(in);<br>
-print(in);<br>
-print();<br>
-return();<br>
-#endfunc;<br>
+```
+#func prwnl(in);
+    print(in);
+    print();
+    return();
+#endfunc;
 
 prwnl(:this has a newline:);
-
+```
 output
 (
 
