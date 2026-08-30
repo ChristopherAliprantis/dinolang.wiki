@@ -23,9 +23,8 @@ break;, stops the loop
 
 **Example**
 
-NOTE: add a tab or 4 spaces in the code of the loop, the example doesn't have this because of github's markdown renderer
-
 CODE(this is a fibonacci program using loops):
+```
 
 count = 10;<br>
 now = 0;<br>
@@ -39,6 +38,7 @@ temp = 0;<br>
     last = temp;<br>
 #endloop;<br>
 
+```
 OUTPUT:
 
 0,<br>
