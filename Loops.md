@@ -26,16 +26,16 @@ break;, stops the loop
 CODE(this is a fibonacci program using loops):
 ```
 
-count = 10;<br>
-now = 0;<br>
-last = 1;<br>
-temp = 0;<br>
-#loop (count);<br>
-    printnnl(now);<br>
-    print(:,:);<br>
-    temp = now;<br>
-    now = +(now, last);<br>
-    last = temp;<br>
+count = 10;
+now = 0;
+last = 1;
+temp = 0;
+#loop (count);
+    printnnl(now);
+    print(:,:);
+    temp = now;
+    now = +(now, last);
+    last = temp;
 #endloop;<br>
 
 ```
