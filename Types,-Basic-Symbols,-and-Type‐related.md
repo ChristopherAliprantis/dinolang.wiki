@@ -107,7 +107,7 @@ out: { :,4:, :,6.7:, :,8:, :,9:}
 **dictionary**
 
 mapped to C# ``` Dictionary<string, dynamic> ```
-
+<!-- ``` Dictionary<dynamic, dynamic> ```-->
 CANNOT BE TURNED TO A STRING
 
 function that initializes one(you can't write the items in a declaration): MakeDictionary();<br>
