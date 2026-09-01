@@ -115,20 +115,35 @@ example: var dict = MakeDictionary();<br>
 out: (an empty dictionary)
 
 function to assign a key to a value: SetDKey(dictionary, string, type);<br>
+<!-- function to assign a key to a value: SetDKey(dictionary, type, type);<br> -->
 example: SetDKey(equations, :6*7:, 42);<br>
 out: the key 6*7 in the dictionary equations now has a value of 42<br>
 
 function to read a key's value GetDKey(dictionary, string);<br>
+<!-- function to read a key's value GetDKey(dictionary, type);<br> -->
 example: GetDKey(emojis, :thumbs_up:);<br>
 out: 👍<br>
 
 function to remove a key: RemoveDKey(dictionary, string);<br>
+<!-- function to remove a key: RemoveDKey(dictionary, type);<br> -->
 example: RemoveDKey(data, :bugreport:);<br>
 out: the key gets removed<br>
 
 function to get a key while removing it: PopDKey(dictionary, string);<br>
+<!-- function to get a key while removing it: PopDKey(dictionary, type);<br> -->
 example: PopDKey(trees, :46:);<br>
+<!-- example: PopDKey(trees, 46);<br> -->
 out: {:4/4/2004:, 23}<br>
+
+<!--
+function to get length of a dictionary: Dlen(dictionary);<br>
+example: Dlen(stuff);<br>
+out: 86<br>
+
+function to get a value of the dictionary from index instead of key name: AtDIndex(dictionary, num);<br>
+example: AtDIndex(clients, 1286);<br>
+out: John Doe<br>
+-->
 
 **bool**
 
