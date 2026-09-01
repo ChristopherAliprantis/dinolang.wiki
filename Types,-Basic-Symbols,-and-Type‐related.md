@@ -67,7 +67,7 @@ function to do exclusive end-index substring: SubString(string,num, num);
 example: SubString(:33dd*:, 0, 3);<br>
 out: 33d<br>
 
-function to find if the string contains a string: ContainsStr((string), (string));<br>
+function to find if the string contains a string: ContainsStr(string, string);<br>
 example:<br>
 in: ContainsStr(bigstring, :12egyq3:);<br>
 out: true<br>
