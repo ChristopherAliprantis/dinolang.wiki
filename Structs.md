@@ -15,7 +15,7 @@
 
 ```
 
-p = NewStruct(:person:); // use NewStruct(string); to make a new instance of a structure;
+p = NewStruct(:person:); // use NewStruct(string) to make a new instance of a structure;
 p.age = 45;
 p.gender = :male:;
 p.ethnicity = :british:;
