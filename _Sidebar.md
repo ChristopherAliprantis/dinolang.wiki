@@ -16,6 +16,7 @@
 * [If Statements](If-statements)
 * [Loops](Loops)
 * [Functions](Functions)
+<!-- * [Structs](Structs) -->
 
 ### Advanced
 * [Program Stuff](Program-Stuff)
