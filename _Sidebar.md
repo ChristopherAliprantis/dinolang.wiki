@@ -19,6 +19,7 @@
 <!-- * [Structs](Structs) -->
 
 ### Advanced
+* [JSON](JSON)
 * [Program Stuff](Program-Stuff)
 * [Randoms](Randoms)
 * [Threading](Threading)
