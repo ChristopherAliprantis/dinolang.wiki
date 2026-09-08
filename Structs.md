@@ -6,6 +6,7 @@
    age; //declaring fields;
    gender;
    ethnicity;
+   children;
 
 #endstruct;
 
@@ -19,6 +20,7 @@ p = NewStruct(:person:); // use NewStruct(string) to make a new instance of a st
 p.age = 45;
 p.gender = :male:;
 p.ethnicity = :british:;
+p.children = { :Charles:, :Emily: };
 
 ```
 **Notes:**
@@ -26,3 +28,9 @@ p.ethnicity = :british:;
 structures can only be declared in root 
 
 you cannot add functions to a structure if you want a more object oriented feel then literally name your function Struct.Function or something
+
+**Other stuff:**
+
+**StructToDictionary(struct);**
+
+Takes a structure and turns it into a dictionary
