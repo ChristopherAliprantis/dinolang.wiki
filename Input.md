@@ -41,9 +41,3 @@ if the path's item is a file, it will return the contents of the file as a strin
 **GetAppDataPath();**
 
 returns the path to the user's AppData folder(the parent folder of Roaming, LocalLow, and Local).
-
-**JSONDeserialize(string);**
-
-Deserializes the json and returns its type
-
-
