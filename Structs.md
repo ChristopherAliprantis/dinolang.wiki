@@ -29,6 +29,8 @@ structures can only be declared in root
 
 you cannot add functions to a structure if you want a more object oriented feel then literally name your function Struct.Function or something
 
+you cannot turn structures into a string using printing or the ToString(type); method
+
 **Other stuff:**
 
 **StructToDictionary(struct);**
