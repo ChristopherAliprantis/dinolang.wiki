@@ -7,7 +7,10 @@ must be ended by semicolon like a command is so you can't have "Derr(:Invalid Co
 
 **Multi-Line Comment Example**
 
-//this<br>
+//
+
+this<br>
 is some code<br>
-for a core math function<br>
+for a core math function
+
 ;
