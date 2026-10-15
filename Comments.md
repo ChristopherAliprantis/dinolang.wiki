@@ -1,7 +1,7 @@
 
 **Comments**
 
-start with // and with ;
+start with // and end with ;
 
 must be ended by semicolon like a command is so you can't have "Derr(:Invalid Code:, ::) //error statement;", but you can have "Derr(:Invalid Code:, ::); //error statement;"
 
