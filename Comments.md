@@ -3,11 +3,9 @@
 
 start with // and with ;
 
-must be per line you can't have "print(:invalid code:) //dasdd;", but you can have "print(:invalid code:); //dasdd;"
+must be ended by semicolon like a command is so you can't have "Derr(:Invalid Code:, ::) //error statement;", but you can have "Derr(:Invalid Code:, ::); //error statement;"
 
 **Multi-Line Comment Example**
 
-//print(var)
+//this<br>
 print(2);
-
-NOTE: the multi-line comment is code because multi-line comments are commonly used to comment out blocks of code
