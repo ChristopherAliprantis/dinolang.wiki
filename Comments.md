@@ -8,4 +8,6 @@ must be ended by semicolon like a command is so you can't have "Derr(:Invalid Co
 **Multi-Line Comment Example**
 
 //this<br>
-print(2);
+is some code 
+for a core math function 
+;
