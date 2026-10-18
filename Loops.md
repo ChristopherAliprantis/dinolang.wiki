@@ -27,6 +27,8 @@ CODE(this is a fibonacci program using loops):
 ```
 
 count = 10;
+zeroaddedin = 1;
+count = +(count, zeroaddedin);
 now = 0;
 last = 1;
 temp = 0;
@@ -51,3 +53,4 @@ OUTPUT:
 13.0,<br>
 21.0,<br>
 34.0,<br>
+55.0,
