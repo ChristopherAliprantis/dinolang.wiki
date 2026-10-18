@@ -106,6 +106,8 @@ out: { :,4:, :,6.7:, :,8:, :,9:}
 
 **dictionary**
 
+Limited items amount of the positive limit of a 32 bit signed integer
+
 mapped to C# ``` Dictionary<dynamic, dynamic> ```
 CANNOT BE TURNED TO A STRING
 
@@ -156,6 +158,8 @@ example of declaration: a = null;
 example if turned to string: NULL
 
 **lists**
+
+Limited items amount of the positive limit of a 32 bit signed integer
 
 example if turned to string: { 1, 2, 4, 8, 16, 32}
 
