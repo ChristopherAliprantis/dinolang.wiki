@@ -93,16 +93,16 @@ example: StringToListWithNums(:hello:);<br>
 out: { 104, 101, 108, 108, 111}<br>
 
 function to split a string's elements by a string separator and turn the segments into a list(discussed later in this document): Ssplit(string, string);<br>
-example: Ssplit(:3, 4, 5:);<br>
+example: Ssplit(:3, 4, 5:, COMMA);<br>
 out: { :3:, : 4:, : 5:}<br>
 
 function that does Ssplit but keeps the separator on the right of each item Ssplitandkeeponright(string, string);<br>
 example: Ssplitandkeeponright(strnums);<br>
-out: { :4,:, :6.7,:, :8,:, :9,:}
+out: { :4,:, :6.7,:, :8,:, :9,:, COMMA}
 
 function that does Ssplit but keeps the separator on the left of each item Ssplitandkeeponleft(string, string);<br>
 example: Ssplitandkeeponleft(strnums);<br>
-out: { :,4:, :,6.7:, :,8:, :,9:}
+out: { :,4:, :,6.7:, :,8:, :,9:, COMMA}
 
 **dictionary**
 
