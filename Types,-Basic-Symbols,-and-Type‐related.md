@@ -189,7 +189,7 @@ out: false<br>
 
 **basics**
 
-a variable is a sord you can assign to a value<br>
+a variable is at its core text assinged to a value. you can assign to a value<br>
 like doing this:
 
 bignum = 12332234322;
