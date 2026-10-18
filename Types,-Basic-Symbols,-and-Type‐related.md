@@ -117,7 +117,7 @@ out: (an empty dictionary)
 
 function to assign a key to a value: SetDKey(dictionary, type, type);<br>
 example: SetDKey(equations, :6*7:, 42);<br>
-out: the key 6*7 in the dictionary equations now has a value of 42<br>
+out: the key ``` 6*7 ``` in the dictionary equations now has a value of 42<br>
 
 function to read a key's value GetDKey(dictionary, type);<br>
 example: GetDKey(emojis, :thumbs_up:);<br>
