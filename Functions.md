@@ -72,7 +72,7 @@ example use in function declaration:<br>
 <!--
 **t**
 
-look at the structures section to find out about it in notes
+look at the structs section in the notes section
 
 -->
 
