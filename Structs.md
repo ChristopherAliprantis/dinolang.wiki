@@ -27,7 +27,7 @@ p.children = { :Charles:, :Emily: };
 
 structures can only be declared in root 
 
-they can be turned to string via ToString(type);
+they can be turned to string via ToString(type); if on a function, reglardless of name you put a flag like t(:person:), inside the t you put the name of structure stored as a string
 
 you cannot add functions to a structure if you want a more object oriented feel then literally name your function Struct.Function or something
 
