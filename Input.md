@@ -12,6 +12,8 @@ print(+(:you entered :, in));<br>
 it returns the string of the key you entered<br>
 (enter key returns NL)
 
+true parameter hides keys pressed, while false does opposite
+
 the boolean parameter represents hiding the entered key<br>
 false, the key you enter is shown<br>
 true, the key you enter is hid<br>
@@ -20,12 +22,14 @@ true, the key you enter is hid<br>
 
 it's ReadLine(); but it hides the input<br>
 like entering a password in a cli.<br>
-so it's called ReadLineP();, Read Line Password.<br>
+so it's called ReadLineP, Read Line Password.<br>
 
 **ReadKeyAscii(bool);**
 
 it's ReadKey(bool); but it returns an ascii value<br>
 it is ment for stuff like detecting arrow keys, but can detect normal capital and lowercase letters.
+
+true parameter hides keys pressed, while false does opposite
 
 
 **File Input:**
