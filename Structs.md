@@ -27,6 +27,8 @@ p.children = { :Charles:, :Emily: };
 
 structures can only be declared in root 
 
+they can be turned to string via ToString(type);
+
 you cannot add functions to a structure if you want a more object oriented feel then literally name your function Struct.Function or something
 
 you cannot turn structures into a string using printing or the ToString(type); method
