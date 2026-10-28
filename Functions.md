@@ -69,5 +69,12 @@ to the line that called the function<br>
 example use in function declaration:<br>
 #func stringmult(str)ad;<br>
 
+<!--
+**t**
+
+look at the structures section to find out about it in notes
+
+-->
+
 (notice flags go after parenthesis in any order)
 
