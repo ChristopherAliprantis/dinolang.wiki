@@ -20,7 +20,7 @@ p = NewStruct(:person:); // use NewStruct(string) to make a new instance of a st
 p.age = 45;
 p.gender = :male:;
 p.ethnicity = :british:;
-p.children = { :Charles:, :Emily: };
+p.children = { :Charles:, :Emma: };
 
 ```
 **Notes:**
