@@ -56,6 +56,8 @@ this has a newline
 
 **Flags:**
 
+<!-- are case insensitive --!>
+
 **a**
 
 makes the function a command function,<br>
