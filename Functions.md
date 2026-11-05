@@ -54,11 +54,13 @@ this has a newline
 
 )
 
-**Flags:**<br>
+**Flags:**
 
 <!-- are case insensitive --!>
 
+
 **a**
+
 
 makes the function a command function,<br>
 meaning it does not require return statement and cannot be assigned to a value<br><br>
@@ -72,7 +74,7 @@ example use in function declaration:<br>
 #func stringmult(str)ad;<br><br>
 
 <!--
-**t**
+**t**<br>
 
 look at the structs section in the notes section
 
