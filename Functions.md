@@ -14,6 +14,8 @@ var = func();
 
 NOTE: if you have parameters don't name them the same name as a Value
 
+NOTE: the parameter that had a variable in it's spot for data putting in the function calling line is a pointer to variable unless it's a num or string
+
 **Return**
 
 return(:Hello, World:);
