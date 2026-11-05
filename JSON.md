@@ -12,5 +12,7 @@ serializes the type you give it into an output of JSON
 **JSON Operations with Structures:**
 
 just use the StructToDictionary(struct); function referenced in the "Structs" section<br>
-for deserialization you must manually convert the dictionary keys and their values to structure fields
+for deserialization you must manually convert the dictionary keys and their values to structure fields using code(of course you can make a function to do that for you)
+
+Also, if you put a structure in JSONSerialize(type); without converting it to a dictionary, you're getting JSON of a list of struct field names, the name of the variable that holds the structure's instance, and the name of the structure(referred to as typename, since a structure is like a custom type), so your pretty much getting every field/property of the struct class I wrote in C# 
 -->
