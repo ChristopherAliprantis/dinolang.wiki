@@ -54,7 +54,7 @@ this has a newline
 
 )
 
-**Flags:**
+**Flags:**<br>
 
 <!-- are case insensitive --!>
 
