@@ -200,6 +200,7 @@ bignum = 12332234322;
 
 will assign the word bignum to the number 12332234322<br>
 so now when every you type bignum as a value, it uses 12332234322 as the value
+if you do bignum = biggernum;, then the variable is copying the data instead of pointing to it.
 
 **values**
 
