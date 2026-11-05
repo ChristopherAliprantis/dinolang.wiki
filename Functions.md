@@ -61,15 +61,15 @@ this has a newline
 **a**
 
 makes the function a command function,<br>
-meaning it does not require return statement and cannot be assigned to a value<br>
+meaning it does not require return statement and cannot be assigned to a value<br><br>
 
 **d**
 
 assigns DLine(a value mentioned in Program Stuff section)<br>
-to the line that called the function<br>
+to the line that called the function<br><br>
 
 example use in function declaration:<br>
-#func stringmult(str)ad;<br>
+#func stringmult(str)ad;<br><br>
 
 <!--
 **t**
