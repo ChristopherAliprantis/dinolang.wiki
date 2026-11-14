@@ -21,6 +21,15 @@ NOTE: the parameter that had a variable in it's spot for data putting in the fun
 return(:Hello, World:);
 
 returns can be empty
+
+<!--
+
+**exiting without returning(technically it's returning null)**
+
+ve;
+
+-->
+
 **End**
 
 #endfunc;
