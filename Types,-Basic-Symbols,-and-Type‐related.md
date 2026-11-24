@@ -161,7 +161,7 @@ example if turned to string: NULL
 
 Limited items amount of the positive limit of a 32 bit signed integer
 
-example if turned to string: { 1, 2, 4, 8, 16, 32}
+example if turned to string: 1, 2, 4, 8, 16, 32
 
 mapped to C# ``` List<dynamic> ```
 
