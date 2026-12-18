@@ -16,7 +16,7 @@
 * [If Statements](If-statements)
 * [Loops](Loops)
 * [Functions](Functions)
-<!-- * [Structs](Structs) -->
+* [Structs](Structs)
 
 ### Advanced
 * [JSON](JSON)
