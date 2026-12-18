@@ -46,8 +46,6 @@ if the path's item is a file, it will return the contents of the file as a strin
 
 returns the path to the user's AppData folder(the parent folder of Roaming, LocalLow, and Local).
 
-<!-- 
-
 **GetItemName(path);
 
 returns the name of the item
@@ -59,5 +57,3 @@ out: :Appdata:
 
 GetItemName(configf);
 out: :Configuration.xml:
-
--->
