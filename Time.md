@@ -23,7 +23,7 @@ parameter 3: years(1 = 365 days)
 
 takes those parameters converts them to microseconds and adds them up
 
-NOTE: for GetD(num,num,num); since it doesn't account for leap years you need to manage that yourself but DateToString(num); accounts for leap years-
+NOTE: for GetD(num,num,num); since it doesn't account for leap years and different spans of a month you need to manage that yourself but DateToString(num); accounts for those
 
 **GetDT(num, num, num, num, num, num);**
 
