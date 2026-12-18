@@ -1,6 +1,6 @@
 **Declaration**
 
-#loop ((amount of times you want it to go(this is stored as a long in C#))); <!-- change to ulong--> or #loop ((boolean value(goes until the value is false)));
+#loop ((amount of times you want it to go(this is stored as a ulong in C#))); or #loop ((boolean value(goes until the value is false)));
 
 **Ending**
 
