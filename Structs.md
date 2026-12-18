@@ -27,7 +27,7 @@ p.children = { :Charles:, :Emma: };
 
 structures can only be declared in root 
 
-they can be turned to string via ToString(type); but only if on a function you put t as a flag which will make that function be called when the ToString function is given an instance of the latest structure you had declared as of writing the function
+they can be turned to string via ToString(type); but only if on a function you put t as a flag which will make that function be called when the ToString function is given an instance of the latest structure you had declared as of writing the function. Also it does same thing for print statements so it will call the binded function 
 
 you cannot add functions to a structure if you want a more object oriented feel then literally name your function Struct.Function or something
 
