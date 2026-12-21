@@ -46,21 +46,34 @@ if the path's item is a file, it will return the contents of the file as a strin
 
 returns the path to the user's AppData folder(the parent folder of Roaming, LocalLow, and Local).
 
-**GetItemName(path);**
+**GetItemName(string);**
 
 returns the name of the item
 
-to examples:
+two examples:
 
-GetItemName(appdatafolder);
-out: :Appdata:
+GetItemName(appdatafolderpath);
+out: :AppdataFolder:
 
 GetItemName(configf);
 out: :Configuration.xml:
 
 <!--
 
-*File Structs*
+**GetFileSize(string)**
+
+returns size of file in bytes
+
+example:
+`
+
+`
+
+-->
+
+<!--
+
+**File Structs**
 
 A file structure is meant as a way to organize a file via struct instead of having to store properties of a file in different variables
 
