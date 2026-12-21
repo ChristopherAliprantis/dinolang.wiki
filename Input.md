@@ -60,14 +60,26 @@ out: :Configuration.xml:
 
 <!--
 
-**GetFileSize(string)**
+**GetItemSize(string)**
 
-returns size of file in bytes
+returns size of the Item in bytes
 
 example:
-`
+```
 
-`
+cpath = +(:C:, COLON, :\:);
+
+
+csize = GetItemSize(cpath);
+
+print(csize);
+
+```
+output:
+```
+219580203008.0
+```
+
 
 -->
 
