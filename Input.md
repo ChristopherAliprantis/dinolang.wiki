@@ -46,7 +46,7 @@ if the path's item is a file, it will return the contents of the file as a strin
 
 returns the path to the user's AppData folder(the parent folder of Roaming, LocalLow, and Local).
 
-**GetItemName(path);
+**GetItemName(path);**
 
 returns the name of the item
 
@@ -84,6 +84,7 @@ NOTES:
 
 also there are no wrapper functions, so you if you want to like Change contents of the file you do like WriteToFile(f.Path, fnewcontent);
 
-that's why its semi oop it is a semi object oriented wrapper but not full oop, because there are no functions that just take the structure and do whatever the function is supposed to do like change the file(which you could already do if you called the MakeFileStruct function again) or erase contents, you need to insert the properties into the file functions I already made, also you could make functions to do what I'm describing but idc about that, and secondly it is semi oop because Dino structs are pretty much identical to Structures in C(which are not full OOP, but it is semi OOP) just you can't imitate a class from like C# or C++ by putting a function pointer because Dino doesn't have pointers but C does. 
+that's why its semi oop it is a semi object oriented wrapper but not full oop, because there are no functions that just take the structure and do whatever the function is supposed to do like change the file(which you could already do if you called the MakeFileStruct function again) or erase contents, you need to insert the properties into the file functions I already made b, because File structures are designed to help with managing files in dino not replace path based file functions with structure based ones, also you could make functions to do what I'm describing but idc about that, and secondly it is semi oop because Dino structs are pretty much identical to Structures in C(which are not full OOP, but it is semi OOP) just you can't imitate a class from like C# or C++ by putting a function pointer because Dino doesn't have pointers but C does. 
+
 
 -->
