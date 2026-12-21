@@ -57,3 +57,33 @@ out: :Appdata:
 
 GetItemName(configf);
 out: :Configuration.xml:
+
+<!--
+
+*File Structs*
+
+A file structure is meant as a way to organize a file via struct instead of having to store properties of a file in different variables
+
+how to make: MakeFileStruct(string);
+in: properties = MakeFileStruct(Ppath);
+out: a new structure with Path and Name properties filled in
+
+PROPERTIES:
+
+Path      : String 
+Name      : String
+Optional  : Struct
+
+OPTIONAL STRUCT:
+
+this is accessed by the property, "Optional"
+its properties are Content, Type, and Size
+these are optional to fill in as name suggests and you have to fill in them yourself
+
+NOTES:
+
+also there are no wrapper functions, so you if you want to like Change contents of the file you do like WriteToFile(f.Path, fnewcontent);
+
+that's why its semi oop it is a semi object oriented wrapper but not full oop, because there are no functions that just take the structure and do whatever the function is supposed to do like change the file(which you could already do if you called the MakeFileStruct function again) or erase contents, you need to insert the properties into the file functions I already made, also you could make functions to do what I'm describing but idc about that, and secondly it is semi oop because Dino structs are pretty much identical to Structures in C(which are not full OOP, but it is semi OOP) just you can't imitate a class from like C# or C++ by putting a function pointer because Dino doesn't have pointers but C does. 
+
+-->
