@@ -159,7 +159,7 @@ example if turned to string: NULL
 
 **lists**
 
-Limited items amount of the positive limit of a 32 bit signed integer
+the positive limit of a 32 bit signed integer is the limit to items
 
 example if turned to string: 1, 2, 4, 8, 16, 32
 
