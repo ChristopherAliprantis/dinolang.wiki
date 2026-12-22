@@ -102,7 +102,15 @@ out: { :4,:, :6.7,:, :8,:, :9,:, COMMA}
 
 function that does Ssplit but keeps the separator on the left of each item Ssplitandkeeponleft(string, string);<br>
 example: Ssplitandkeeponleft(strnums);<br>
-out: { :,4:, :,6.7:, :,8:, :,9:, COMMA}
+out: { :,4:, :,6.7:, :,8:, :,9:, COMMA}<br>
+
+<!--
+
+function to multiply or copy a string many times: CopyStr(string, num);
+example: CopyStr(:str:, 3);<br>
+out: strstrstr
+
+-->
 
 **dictionary**
 
