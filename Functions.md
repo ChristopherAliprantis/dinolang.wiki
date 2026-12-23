@@ -84,7 +84,7 @@ example use in function declaration:<br>
 
 **t**
 
-look at the structs section in the notes section
+look at the structs section, in the notes section
 <!--
 **i**
 
@@ -105,6 +105,7 @@ example:
     #loop(Llen(p));
         new = AtLIndex(p, i);
         added = +(added, new);
+        i = +(i, 1);
     #endloop;
     return(added);
 #endfunc;
