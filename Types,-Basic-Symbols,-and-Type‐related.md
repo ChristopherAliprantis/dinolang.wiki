@@ -240,6 +240,8 @@ use SC symbol for ";"
 
 use PI symbol to get Π but the value is exactly 3.1415926535897932384626433833
 
+<!-- use DV symbol to get the version of Dino, it is a string and is just the number, so the value would be :2.1:(2.1 in a string) if you are using 2.1 -->
+
 **shared functions**
 
 **ToString(type)**
