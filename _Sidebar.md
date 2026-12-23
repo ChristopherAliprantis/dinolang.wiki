@@ -1,6 +1,7 @@
 ## Dino Programming Language Documentation Table of Contents
 
 ### Before You Start
+* [Home](Home))
 * [Command Line Tool Help](Command‐Line-Tool-Help)
 
 ### Firsts
